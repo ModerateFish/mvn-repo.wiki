@@ -12,8 +12,8 @@
 (2) 在模块的build.gradle文件中加入语句引入依赖：
  dependencies {
      ...
-     compile 'com.thornbirds:component:1.0.1'
-     compile 'com.thornbirds:componentAndroid:1.0.1'
+     compile 'com.thornbirds:component:1.0.0'
+     compile 'com.thornbirds:componentAndroid:1.0.0'
  }
 
 ===自动生成代码的python脚本使用
